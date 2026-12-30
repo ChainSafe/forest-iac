@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    brotli (0.8.0)
+    brotli (0.9.1)
 
 PLATFORMS
   ruby
@@ -11,7 +11,7 @@ DEPENDENCIES
   brotli
 
 CHECKSUMS
-  brotli (0.8.0) sha256=0c5a42046b3b603fb109656881147fd76064c034b7d19c1b4fcc32a093a4d55d
+  brotli (0.9.1) sha256=b6f6aeacfd893475e3252e61add3e46951b2a3d805b679f8b88c386b64557210
 
 RUBY VERSION
   ruby 4.0.5
